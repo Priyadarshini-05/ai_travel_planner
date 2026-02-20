@@ -16,7 +16,7 @@ const containerStyle = {
 };
 
 export function MapView({ destination, itinerary, onClose }: MapViewProps) {
-    const apiKey = (import.meta as any).env?.VITE_GOOGLE_MAPS_API_KEY || 'AIzaSyAZklvarjdMVmQj-cCRsKOnH56V9J-p_wA';
+    const apiKey = (import.meta as any).env?.VITE_GOOGLE_MAPS_API_KEY || '';
     const { isLoaded } = useJsApiLoader({
         id: 'google-map-script',
         googleMapsApiKey: apiKey

@@ -7,13 +7,13 @@ I've already set up the project structure. You just need to add these keys to ma
 
 ```env
 # 1. MongoDB Atlas (Our Production Database)
-MONGODB_URI=mongodb+srv://samikshaprathip28_db_user:samiksha123@cluster0.jfjtnvo.mongodb.net/travel_planner?retryWrites=true&w=majority&appName=Cluster0
+MONGODB_URI=your_mongodb_uri_here
 
 # 2. OpenRouter API (Our primary AI engine)
-OPENROUTER_API_KEY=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
+OPENROUTER_API_KEY=your_openrouter_api_key_here
 
 # 3. Google Maps Platform (For markers and autocomplete)
-GOOGLE_PLACES_API_KEY=AIzaSyAZklvarjdMVmQj-cCRsKOnH56V9J-p_wA
+GOOGLE_PLACES_API_KEY=your_google_maps_api_key_here
 
 # 4. Auth Secret
 JWT_SECRET=solotrip_team_secret_2026
